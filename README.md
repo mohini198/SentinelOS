@@ -8,6 +8,7 @@ The core runs **without any AI**. Diagnosis is rule-based. An LLM is an optional
 
 ![Overview](docs/screenshots/overview.png)
 
+
 ## Why this project
 
 When a Linux server fails, an admin has to notice it, run `top`, `dmesg`, `lsof`, interpret the output and then run a fix carefully. A wrong command can make things worse. Fully automatic "self-healing" scripts act without understanding or oversight. SentinelOS sits in between: automatic detection and diagnosis, human decision, verified execution.
